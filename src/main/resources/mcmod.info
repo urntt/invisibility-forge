@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "invisibility",
+    "name": "invisibility",
+    "description": "Shows invisible entities translucent or visible.",
+    "version": "${version}",
+    "mcversion": "${minecraft_version}",
+    "url": "https://github.com/urntt/invisibility-forge",
+    "updateUrl": "",
+    "authorList": ["urntt"],
+    "credits": "",
+    "logoFile": "assets/invisibility/icon.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

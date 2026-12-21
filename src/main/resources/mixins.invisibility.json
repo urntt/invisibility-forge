@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "com.urntt.invisibility.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "refmap": "mixins.invisibility.refmap.json",
+  "client": [
+    "EntityMixin",
+    "EntityPlayerMixin",
+    "RenderManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

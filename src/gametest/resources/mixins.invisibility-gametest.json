@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "com.urntt.invisibility.gametest.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "refmap": "mixins.invisibility-gametest.refmap.json",
+  "client": [
+    "RendererLivingEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
