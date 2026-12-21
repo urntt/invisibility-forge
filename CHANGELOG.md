@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.0+1.8.9] - 2026-12-21
+
 ### Added
 
 - Show invisible entities on Minecraft 1.8.9 with Forge: drawn translucent, the way vanilla shows invisible teammates, or drawn normally, as if they were not invisible, including their shadows, capes, and other parts. Name tags of invisible entities follow the rules for visible entities. The features match [invisibility](https://github.com/urntt/invisibility) `1.0.0+26.4.1` for Fabric.
